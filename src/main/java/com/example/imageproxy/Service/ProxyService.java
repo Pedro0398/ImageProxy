@@ -1,9 +1,7 @@
 package com.example.imageproxy.Service;
 
 import net.coobird.thumbnailator.Thumbnails;
-import org.springframework.http.MediaType;
 import org.springframework.stereotype.Service;
-import org.springframework.web.client.RestClient;
 
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
